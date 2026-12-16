@@ -33,7 +33,7 @@
 | 5    | [测试与代码质量](./slides/Lec05-Software%20Testing%20and%20Code%20Quality.pdf) | 测试概念、测试替身、pytest、代码质量、ruff、pre-commit     | HW3               |
 | 6    | [打包与分发](./slides/Lec06-Packaging%20and%20Distributing.pdf)                | Python软件包格式、构建过程、发布过程、uv                   | HW4               |
 | 7    | [Docker与容器化开发](./slides/Lec07-Docker.pdf)                                | 虚拟机、容器、镜像、Docker、Docker Hub、镜像构建、容器管理 | HW4               |
-| 8    | [CI/CD与GitHub Actions]                                                        | 持续集成、持续发布、持续部署、GitHub Actions               | HW4               |
+| 8    | [CI/CD与GitHub Actions](./slides/Lec08-CI%20CD%20and%20GitHub%20Actions.pdf)   | 持续集成、持续发布、持续部署、GitHub Actions               | HW4               |
 
 8学时上机用于作业和项目实践、问题排查与教师答疑，可随教学进度安排。各项提交时间以课程仓库公告为准。
 
